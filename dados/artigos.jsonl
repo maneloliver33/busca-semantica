@@ -1,0 +1,36 @@
+{"id": "art-01", "area": "estoque", "titulo": "Conferência de estoque", "texto": "Uma vez por mês, conte os itens de cada prateleira e compare com o saldo do sistema. Registre a diferença e o motivo antes de corrigir a quantidade."}
+{"id": "art-02", "area": "estoque", "titulo": "Estoque mínimo", "texto": "Cada material tem um saldo mínimo. Quando a quantidade fica abaixo dele, o sistema avisa o comprador para repor antes que acabe."}
+{"id": "art-03", "area": "estoque", "titulo": "Entrada de material", "texto": "Ao receber a mercadoria, confira a nota fiscal, a quantidade e o estado da embalagem. Só depois lance a entrada no sistema."}
+{"id": "art-04", "area": "estoque", "titulo": "Saída de material", "texto": "Toda retirada precisa de uma requisição com o nome de quem pediu e o local de uso. Sem requisição, o almoxarife não entrega."}
+{"id": "art-05", "area": "estoque", "titulo": "Devolução ao almoxarifado", "texto": "O que sobrou do serviço volta para o almoxarifado limpo e identificado. A devolução aumenta o saldo e reduz o consumo do local."}
+{"id": "art-06", "area": "estoque", "titulo": "Produtos com validade", "texto": "Colas, tintas e silicones vencem. Guarde os mais antigos na frente e use primeiro o que vence antes."}
+{"id": "art-07", "area": "estoque", "titulo": "Armazenamento de cimento", "texto": "Empilhe os sacos de cimento sobre estrados, longe da parede e da umidade, com no máximo dez sacos por pilha."}
+{"id": "art-08", "area": "compras", "titulo": "Pedido de compra", "texto": "O pedido informa o material, a quantidade, o prazo e o centro de custo. Pedidos incompletos voltam para quem solicitou."}
+{"id": "art-09", "area": "compras", "titulo": "Cotação com fornecedores", "texto": "Peça preço a pelo menos três fornecedores e compare valor, prazo de entrega e frete. Guarde as propostas junto do pedido."}
+{"id": "art-10", "area": "compras", "titulo": "Aprovação de compras", "texto": "Compras acima de 5 mil reais dependem da aprovação da gerência. Abaixo desse valor, o supervisor pode liberar."}
+{"id": "art-11", "area": "compras", "titulo": "Compra de emergência", "texto": "Em parada de serviço, o supervisor pode comprar sem cotação, desde que justifique por escrito no mesmo dia."}
+{"id": "art-12", "area": "compras", "titulo": "Cadastro de fornecedor", "texto": "Para cadastrar um fornecedor, peça CNPJ, dados bancários e contato comercial. O financeiro confere antes de liberar o primeiro pagamento."}
+{"id": "art-13", "area": "compras", "titulo": "Entrega atrasada", "texto": "Se o fornecedor passar do prazo, registre o atraso e cobre uma nova data. Dois atrasos seguidos pedem a busca de outro fornecedor."}
+{"id": "art-14", "area": "equipamentos", "titulo": "Transferência de equipamento", "texto": "Para mudar um equipamento de obra, registre a origem, o destino e o responsável. Quem recebe assina o comprovante."}
+{"id": "art-15", "area": "equipamentos", "titulo": "Manutenção preventiva", "texto": "Troque óleo e filtros nas horas indicadas pelo fabricante. A revisão programada evita que a máquina pare no meio do serviço."}
+{"id": "art-16", "area": "equipamentos", "titulo": "Equipamento com defeito", "texto": "Ao notar falha, desligue a máquina, coloque a etiqueta de bloqueio e avise a manutenção. Ninguém usa até a liberação."}
+{"id": "art-17", "area": "equipamentos", "titulo": "Equipamento alugado", "texto": "A diária da locação corre mesmo com o equipamento parado. Devolva à locadora assim que o serviço terminar."}
+{"id": "art-18", "area": "equipamentos", "titulo": "Perda ou roubo", "texto": "Em caso de furto, faça o boletim de ocorrência no mesmo dia e envie a cópia para o setor de patrimônio."}
+{"id": "art-19", "area": "equipamentos", "titulo": "Gerador de energia", "texto": "Ligue o gerador em área aberta, nunca em local fechado, porque a fumaça do motor é tóxica. Abasteça somente com ele frio."}
+{"id": "art-20", "area": "equipamentos", "titulo": "Código de falha E-204", "texto": "O código E-204 no painel do compressor indica pressão baixa. Verifique vazamento nas mangueiras e o nível de óleo."}
+{"id": "art-21", "area": "equipamentos", "titulo": "Código de falha E-310", "texto": "O código E-310 no painel do compressor indica excesso de temperatura. Desligue e limpe o radiador antes de religar."}
+{"id": "art-22", "area": "segurança", "titulo": "Uso de capacete e botina", "texto": "Capacete e botina são obrigatórios em toda a área de serviço, também para visitantes. Troque o capacete depois de qualquer impacto."}
+{"id": "art-23", "area": "segurança", "titulo": "Trabalho em altura (NR-35)", "texto": "Acima de dois metros é preciso treinamento NR-35, cinto de segurança preso a um ponto firme e autorização do dia."}
+{"id": "art-24", "area": "segurança", "titulo": "Espaço confinado (NR-33)", "texto": "A entrada em tanques e galerias segue a NR-33: medição do ar, vigia do lado de fora e permissão assinada."}
+{"id": "art-25", "area": "segurança", "titulo": "Acidente de trabalho", "texto": "Socorra a vítima, chame o resgate e isole o local. Comunique o setor de segurança imediatamente, mesmo que o ferimento pareça leve."}
+{"id": "art-26", "area": "segurança", "titulo": "Proteção para os ouvidos", "texto": "Perto de máquinas barulhentas, use protetor auricular durante todo o tempo. A perda de audição não tem volta."}
+{"id": "art-27", "area": "segurança", "titulo": "Calor intenso", "texto": "Em dias muito quentes, beba água a cada vinte minutos e faça pausas na sombra. Tontura e enjoo são sinais de alerta."}
+{"id": "art-28", "area": "segurança", "titulo": "Extintores", "texto": "Verifique o lacre e a pressão todo mês. Deixe o acesso livre e nunca pendure objetos no extintor."}
+{"id": "art-29", "area": "pessoas", "titulo": "Registro de ponto", "texto": "Marque a entrada, o almoço e a saída no relógio. Se esquecer, peça a correção ao encarregado em até dois dias."}
+{"id": "art-30", "area": "pessoas", "titulo": "Atestado médico", "texto": "Entregue o atestado ao RH em até 48 horas. O documento precisa ter data, período de afastamento e assinatura do médico."}
+{"id": "art-31", "area": "pessoas", "titulo": "Pedido de férias", "texto": "Combine o período com o chefe e envie o pedido com 60 dias de antecedência. O pagamento sai dois dias antes do descanso."}
+{"id": "art-32", "area": "pessoas", "titulo": "Vale-transporte", "texto": "Informe ao RH o endereço e as linhas de ônibus usadas. Mudou de casa? Atualize o cadastro para não perder o benefício."}
+{"id": "art-33", "area": "pessoas", "titulo": "Horas extras", "texto": "Só faça hora extra com autorização prévia do encarregado. O tempo a mais vai para o banco de horas ou para a folha."}
+{"id": "art-34", "area": "pessoas", "titulo": "Integração de novos funcionários", "texto": "No primeiro dia, a pessoa conhece as regras, recebe os equipamentos de proteção e assina a ficha de entrega."}
+{"id": "art-35", "area": "pessoas", "titulo": "Exame periódico", "texto": "O exame médico periódico é anual. O RH avisa a data, e quem faltar não pode continuar no serviço até regularizar."}
+{"id": "art-36", "area": "pessoas", "titulo": "Desligamento", "texto": "No último dia, devolva crachá, uniforme e ferramentas. O exame demissional deve ser feito antes do acerto final."}

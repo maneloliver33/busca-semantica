@@ -1,0 +1,30 @@
+{"tipo": "direta", "pergunta": "como fazer a conferência de estoque", "esperado": "art-01"}
+{"tipo": "direta", "pergunta": "o que precisa ter no pedido de compra", "esperado": "art-08"}
+{"tipo": "direta", "pergunta": "quando entregar o atestado médico", "esperado": "art-30"}
+{"tipo": "direta", "pergunta": "regras para hora extra", "esperado": "art-33"}
+{"tipo": "direta", "pergunta": "manutenção preventiva da máquina", "esperado": "art-15"}
+{"tipo": "direta", "pergunta": "como transferir equipamento entre obras", "esperado": "art-14"}
+{"tipo": "direta", "pergunta": "uso de protetor auricular", "esperado": "art-26"}
+{"tipo": "direta", "pergunta": "cadastro de fornecedor novo", "esperado": "art-12"}
+{"tipo": "direta", "pergunta": "como armazenar sacos de cimento", "esperado": "art-07"}
+{"tipo": "direta", "pergunta": "verificação mensal dos extintores", "esperado": "art-28"}
+{"tipo": "outras palavras", "pergunta": "fiquei doente e faltei, o que faço?", "esperado": "art-30"}
+{"tipo": "outras palavras", "pergunta": "meu colega se machucou", "esperado": "art-25"}
+{"tipo": "outras palavras", "pergunta": "a betoneira quebrou", "esperado": "art-16"}
+{"tipo": "outras palavras", "pergunta": "levaram a furadeira do canteiro", "esperado": "art-18"}
+{"tipo": "outras palavras", "pergunta": "quero viajar em janeiro e ficar uns dias em casa", "esperado": "art-31"}
+{"tipo": "outras palavras", "pergunta": "esqueci de bater o cartão", "esperado": "art-29"}
+{"tipo": "outras palavras", "pergunta": "está acabando o parafuso", "esperado": "art-02"}
+{"tipo": "outras palavras", "pergunta": "quem autoriza um gasto alto", "esperado": "art-10"}
+{"tipo": "outras palavras", "pergunta": "sobrou tinta depois do serviço", "esperado": "art-05"}
+{"tipo": "outras palavras", "pergunta": "o caminhão do vendedor não chegou no dia marcado", "esperado": "art-13"}
+{"tipo": "outras palavras", "pergunta": "precisamos da peça hoje, sem tempo de pesquisar preço", "esperado": "art-11"}
+{"tipo": "outras palavras", "pergunta": "vou sair da empresa, o que tenho que devolver", "esperado": "art-36"}
+{"tipo": "outras palavras", "pergunta": "começo a trabalhar amanhã", "esperado": "art-34"}
+{"tipo": "outras palavras", "pergunta": "sol forte e muita sede", "esperado": "art-27"}
+{"tipo": "código", "pergunta": "E-204", "esperado": "art-20"}
+{"tipo": "código", "pergunta": "erro E-310 no compressor", "esperado": "art-21"}
+{"tipo": "código", "pergunta": "NR-35", "esperado": "art-23"}
+{"tipo": "código", "pergunta": "exigências da NR-33", "esperado": "art-24"}
+{"tipo": "código", "pergunta": "painel mostra E-204, o que verificar", "esperado": "art-20"}
+{"tipo": "código", "pergunta": "treinamento NR-35", "esperado": "art-23"}
